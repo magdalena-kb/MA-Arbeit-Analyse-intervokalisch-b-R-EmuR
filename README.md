@@ -1,3 +1,3 @@
 # MA-Arbeit-Analyse-intervokalisch-b-R-EmuR
 
-Repositorium zum MA-Arbeitsprojekt b-Spirantisierung. 
+Repositorium zum Masterarbeitsprojekt b-Spirantisierung. 
